@@ -1,0 +1,31 @@
+
+:root {
+  --maroon: #211414;
+  --gold: #d9b477;
+  --ivory: #f8eee2;
+}
+
+body {
+  background: var(--maroon);
+  color: var(--ivory);
+  font-family: Georgia, serif;
+}
+
+header {
+  background: var(--maroon);
+}
+
+.logo {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(160deg, #3a191c, var(--maroon));
+}
+
+.cta {
+  background: var(--gold);
+  color: var(--maroon);
+  padding: 15px 28px;
+  border-radius: 4px;
+}
