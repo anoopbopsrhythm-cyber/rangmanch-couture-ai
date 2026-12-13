@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RANGMANCH | The Wedding, Reimagined</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #211414;
+      color: #f8eee2;
+      font-family: Georgia, serif;
+    }
+
+    header {
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #765044;
+    }
+
+    .logo {
+      color: #d9b477;
+      font-size: 25px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    nav {
+      color: #e8d8c5;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 22px 75px;
+      background: linear-gradient(160deg, #3a191c, #211414);
+    }
+
+    .eyebrow {
+      color: #d9b477;
+      letter-spacing: 4px;
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 10vw, 65px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: #d9b477;
+      font-style: italic;
+    }
+
+    .hero p {
+      color: #e2cfc0;
+      font-size: 16px;
+      line-height: 1.8;
+      max-width: 450px;
+      margin: auto;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 15px 28px;
+      background: #c6a16a;
+      color: #211414;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    .section {
+      padding: 55px 22px;
+      text-align: center;
+    }
+
+    .section h2 {
+      color: #d9b477;
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .section p {
+      color: #d8c5b5;
+      line-height: 1.8;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .service {
+      border: 1px solid #765044;
+      padding: 28px 18px;
+      border-radius: 8px;
+      background: #2d1c1c;
+    }
+
+    .service h3 {
+      color: #e1c18d;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      padding: 30px 20px;
+      text-align: center;
+      color: #bba99b;
+      border-top: 1px solid #765044;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+    }
+
+    @media (min-width: 650px) {
+      .services {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">RANGMANCH</div>
+    <nav>THE WEDDING, REIMAGINED</nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">YOUR STORY. YOUR CELEBRATION.</div>
+
+      <h1>
+        Every wedding<br>
+        tells a <span>story.</span>
+      </h1>
+
+      <p>
+        Where heritage meets imagination.
+        Discover personalised wedding couture,
+        thoughtful design and unforgettable experiences.
+      </p>
+
+      <a href="#studio" class="cta">Explore Our Studio</a>
+    </section>
+
+    <section class="section" id="studio">
+      <h2>Designed Around You</h2>
+
+      <p>
+        From your first outfit sketch to the final
+        wedding celebration, every detail deserves
+        its own story.
+      </p>
+
+      <div class="services">
+
+        <div class="service">
+          <h3>Bridal Couture</h3>
+          <p>Personalised bridal looks inspired by your heritage and vision.</p>
+        </div>
+
+        <div class="service">
+          <h3>Groom Styling</h3>
+          <p>Distinctive traditional and contemporary wedding attire.</p>
+        </div>
+
+        <div class="service">
+          <h3>Wedding Experiences</h3>
+          <p>Creative celebrations designed around your family's story.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    RANGMANCH · AFFORDABLE LUXURY. UNIQUELY YOURS.
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
